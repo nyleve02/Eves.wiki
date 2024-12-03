@@ -1,0 +1,1 @@
+UK is a home away from home. You see familiar faces who long to be with their flesh and blood - their family. However, it is not that easy. Less than 16 hours of air trip is not a walk in the park. It is exhausting. You must be mentally and financially prepared if you want to truly enjoy your time with your family.
